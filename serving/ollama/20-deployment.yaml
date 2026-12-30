@@ -21,7 +21,7 @@ spec:
         workload: llm       # run only on k8s-worker2-llm
       containers:
         - name: ollama
-          image: 192.168.68.147/k8s/ollama:0.34.4
+          image: registry.example.local/k8s/ollama:0.34.4
           ports:
             - name: http
               containerPort: 11434
